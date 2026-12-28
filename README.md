@@ -2,7 +2,7 @@
 
 A line-following robot with no microcontroller and no code. Two light sensors, one LM358 and two transistors make every steering decision in hardware.
 
-<p align="center"><img src="images/robot.jpg" width="420" alt="The assembled robot: breadboard, Li-ion cell and two driven wheels"></p>
+<p align="center"><img src="robot.jpg" width="420" alt="The assembled robot: breadboard, Li-ion cell and two driven wheels"></p>
 
 Team project for EEE 4204 (Electronics I Lab), Islamic University of Technology, September 2026.
 
@@ -18,11 +18,11 @@ Because the comparator inputs are cross-coupled, the robot reacts to the *differ
 
 ## Circuit
 
-![Schematic drawn in Proteus](images/circuit.png)
+![Schematic drawn in Proteus](circuit.png)
 
 In the simulation schematic, LEDs D3 and D4 stand in for the two motors. We tested the hardware the same way, checking the comparators with LEDs before connecting any motor.
 
-![Sensor and comparator stage on the breadboard](images/breadboard.jpg)
+![Sensor and comparator stage on the breadboard](breadboard.jpg)
 
 ## Parts
 
